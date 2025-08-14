@@ -1,0 +1,14 @@
+# direnv による環境設定ファイル
+.envrc
+.env    # direnv が .env ファイルもロードする設定の場合、併せて無視する
+
+# direnv キャッシュディレクトリ（もし使用している場合）
+.direnv/
+
+# Terraform 固有（参考；必要に応じて追加）
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+.terraform.tfvars
